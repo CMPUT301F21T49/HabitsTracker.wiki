@@ -2,8 +2,8 @@
 **Product Backlog**
 - [Requirements](https://github.com/CMPUT301F21T49/HabitsTracker/wiki/Requirements)
 
-**[UML]()**
+**[UML](https://github.com/CMPUT301F21T49/HabitsTracker/wiki/UML)**
 
-**[StoryBoard]()**
+**[StoryBoard](https://github.com/CMPUT301F21T49/HabitsTracker/wiki/StoryBoard)**
 
-**[CRC Cards]()**
+**[CRC Cards](https://github.com/CMPUT301F21T49/HabitsTracker/wiki/CRCcards)**
