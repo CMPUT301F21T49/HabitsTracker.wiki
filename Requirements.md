@@ -12,7 +12,7 @@
 
       - and have an add button at the bottom of the list view
 
-   - Users can delete Habit (US 01.05.01) 
+   - Users can delete Habit, all there Habit Events will be deleted as well (US 01.05.01) 
 
 3. Users can see their HabitEvents (uncompleted) for each day (US 02.01.01)
    - Users can edit this habit event to tag it completed
