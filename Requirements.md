@@ -19,7 +19,7 @@
 
       - optional comment of up to 20 characters (US 02.02.01)
       - optional photograph to record what happened (US 02.03.01)
-      - optional location to record where it happened (US 06.01.01)
+      - optional location to record where it happened (US 06.01.01) [Using Google maps, high risk]
    - Completed habit events can be viewed and edited (US 02.04.01, US 02.05.01)*
    - Completed habit events can be deleted (US 02.06.01)*
 
