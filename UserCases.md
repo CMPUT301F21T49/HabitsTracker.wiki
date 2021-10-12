@@ -1,15 +1,160 @@
 # Use Cases
 
-## |Use Case ID: UC1 | Use Case Name: Add Habit |  
-### |Created By: Justin | Last Updated By: Justin |  
-### |Date Created: 11/10/2021 | Date Last Updated: 11/10/2021 |  
+
+### Use Case ID: UC1 | Use Case Name: Add a Habit  
+#### Created By: Justin | Last Updated By: Justin  
+#### Date Created: 11/10/2021 | Date Last Updated: 11/10/2021  
 
 ***
 
-| Actors | | |
-| Description | | |
-| Preconditions | | |
-| Postconditions| | |
-| Normal Course| | |
-| Alternative Course| | |
-| Exceptions | | |
+**Actors**  
+- User  
+
+**Description**  
+The customer creates a new habit. The user is required to enter valid input for a title, reason, and a date start. Once this is done, the new habit is added to a list.  
+**Preconditions**  
+1. User is logged in  
+
+**Postconditions**  
+1. New Habit Added to Habit List  
+
+**Normal Course**  
+1.0.0. Customer request to add a Habit from MainActivity  
+1.0.1. Add Habit Fragment opens  
+1.0.2. Customer completes prompted Fragment  
+(Alternative Course 1.1)  
+1.0.3 Customer selects to add new Habit  
+**Alternative Course**  
+1.1.0 Customer returns to MainActivity  
+**Exceptions**  
+1.0.E.1 Invalid User Input (at step 1.0.2)  
+- Invalid input is marked as incorrect
+***
+
+### Use Case ID: UC2 | Use Case Name: Plan Habit  
+#### Created By: Justin | Last Updated By: Justin  
+#### Date Created: 11/10/2021 | Date Last Updated: 11/10/2021  
+
+***
+
+**Actors**  
+- User  
+
+**Description**  
+User selects days of the week a habit will occur.
+**Preconditions**  
+1. User is logged in  
+2. Habit exists
+
+**Postconditions**  
+1. Habit days of the week updated/set
+
+**Normal Course**  
+1.0.0. User selects a habit  
+1.0.1. User selects to set/update plan  
+1.0.2. Plan selector fragment opens
+1.0.3. User selects days  
+(Alternative Course 1.1)
+1.0.4. User confirms changes  
+**Alternative Course**  
+1.1.0 User returns to MainActivity  
+**Exceptions**  
+
+***
+
+### Use Case ID: UC3 | Use Case Name: View Habit  
+#### Created By: Justin | Last Updated By: Justin  
+#### Date Created: 11/10/2021 | Date Last Updated: 11/10/2021  
+
+***
+
+**Actors**  
+- User
+
+**Description**  
+User selects a Habit to view its details.  
+**Preconditions**  
+1. User is logged in
+2. Habit exists
+
+**Postconditions**  
+1. Habit remains the same
+
+**Normal Course**  
+1.0.0 User selects a habit
+1.0.1 Habit details are displayed
+**Alternative Course**  
+**Exceptions**  
+
+***
+### Use Case ID: UC4 | Use Case Name: Edit Habit  
+#### Created By: Justin | Last Updated By: Justin  
+#### Date Created: 11/10/2021 | Date Last Updated: 11/10/2021  
+
+***
+
+**Actors**  
+- User  
+
+**Description**  
+User edits selected habit.  
+**Preconditions**  
+1. User is logged in  
+2. Habit exists  
+
+**Postconditions**  
+1. Edited Details are persistent  
+
+**Normal Course**  
+1.0.0 User selects a habit  
+1.0.1 User selects to edit habit  
+1.0.2 Edit Habit Fragment is displayed
+1.0.3 User inputs data
+(Alternative Course 1.1)
+1.0.4 User confirms changes
+**Alternative Course**  
+1.1.0 User declines changes  
+1.1.1 User is returned to Habit View  
+**Exceptions**  
+1.0.E.1 Users input is invalid  
+- Invalid input is marked as invalid
+- User must re-do invalid input
+
+***
+### Use Case ID: UC5 | Use Case Name: Delete a Habit  
+#### Created By: Justin | Last Updated By: Justin  
+#### Date Created: 11/10/2021 | Date Last Updated: 11/10/2021  
+
+***
+
+**Actors**  
+- User
+
+**Description**  
+User selects to delete a habit.  
+**Preconditions**  
+1. User is logged in
+2. Habit exists
+
+**Postconditions** 
+1. Habit is removed from habit list
+**Normal Course**  
+**Alternative Course**  
+**Exceptions**  
+
+***
+### Use Case ID: UC1 | Use Case Name: Add a Habit  
+#### Created By: Justin | Last Updated By: Justin  
+#### Date Created: 11/10/2021 | Date Last Updated: 11/10/2021  
+
+***
+
+**Actors**  
+**Description**  
+**Preconditions**  
+**Postconditions**  
+**Normal Course**  
+**Alternative Course**  
+**Exceptions**  
+
+***
