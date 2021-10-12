@@ -154,7 +154,119 @@ User selects to delete a habit.
 **Exceptions**  
 
 ***
-### Use Case ID: UC1 | Use Case Name: Add a Habit  
+### Use Case ID: UC1 | Use Case Name: Create Habit Event
+**Created By: Justin | Last Updated By: Justin**  
+**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
+
+***
+
+**Actors**  
+**Description**  
+**Preconditions**  
+**Postconditions**  
+**Normal Course**  
+**Alternative Course**  
+**Exceptions**  
+
+***
+
+### Use Case ID: UC1 | Use Case Name: View Habit Event
+**Created By: Justin | Last Updated By: Justin**  
+**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
+
+***
+
+**Actors**  
+**Description**  
+**Preconditions**  
+**Postconditions**  
+**Normal Course**  
+**Alternative Course**  
+**Exceptions**  
+
+***
+
+### Use Case ID: UC1 | Use Case Name: Edit Habit Event
+**Created By: Justin | Last Updated By: Justin**  
+**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
+
+***
+
+**Actors**  
+**Description**  
+**Preconditions**  
+**Postconditions**  
+**Normal Course**  
+**Alternative Course**  
+**Exceptions**  
+
+***
+
+### Use Case ID: UC1 | Use Case Name: Delete Habit Event
+**Created By: Justin | Last Updated By: Justin**  
+**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
+
+***
+
+**Actors**  
+**Description**  
+**Preconditions**  
+**Postconditions**  
+**Normal Course**  
+**Alternative Course**  
+**Exceptions**  
+
+***
+
+### Use Case ID: UC1 | Use Case Name: View Other Users Habits
+**Created By: Justin | Last Updated By: Justin**  
+**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
+
+***
+
+**Actors**  
+**Description**  
+**Preconditions**  
+**Postconditions**  
+**Normal Course**  
+**Alternative Course**  
+**Exceptions**  
+
+***
+
+### Use Case ID: UC1 | Use Case Name: Search Other Users
+**Created By: Justin | Last Updated By: Justin**  
+**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
+
+***
+
+**Actors**  
+**Description**  
+**Preconditions**  
+**Postconditions**  
+**Normal Course**  
+**Alternative Course**  
+**Exceptions**  
+
+***
+
+### Use Case ID: UC1 | Use Case Name: Complete a Habit Event
+**Created By: Justin | Last Updated By: Justin**  
+**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
+
+***
+
+**Actors**  
+**Description**  
+**Preconditions**  
+**Postconditions**  
+**Normal Course**  
+**Alternative Course**  
+**Exceptions**  
+
+***
+
+### Use Case ID: UC1 | Use Case Name: View Own Profile
 **Created By: Justin | Last Updated By: Justin**  
 **Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
 
