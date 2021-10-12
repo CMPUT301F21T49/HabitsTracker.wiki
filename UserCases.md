@@ -146,7 +146,8 @@ User selects to delete a habit.
 (Alternative Course 1.1)  
 1.0.3. User proceeds  
 1.0.4. Habit is removed from Habit List  
-1.0.5. User is returned to MainActivity  
+1.0.5. All events associated to habit are deleted
+1.0.6. User is returned to MainActivity  
 
 **Alternative Course**  
 1.1.0 User does not proceed  
