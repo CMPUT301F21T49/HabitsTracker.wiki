@@ -41,7 +41,7 @@ The customer creates a new habit. The user is required to enter valid input for 
 - User  
 
 **Description**  
-User selects days of the week a habit will occur.
+User selects days of the week a habit will occur.  
 **Preconditions**  
 1. User is logged in  
 2. Habit exists
@@ -108,17 +108,17 @@ User edits selected habit.
 **Normal Course**  
 1.0.0 User selects a habit  
 1.0.1 User selects to edit habit  
-1.0.2 Edit Habit Fragment is displayed
-1.0.3 User inputs data
-(Alternative Course 1.1)
-1.0.4 User confirms changes
+1.0.2 Edit Habit Fragment is displayed  
+1.0.3 User inputs data  
+(Alternative Course 1.1)  
+1.0.4 User confirms changes  
 **Alternative Course**  
 1.1.0 User declines changes  
 1.1.1 User is returned to Habit View  
 **Exceptions**  
 1.0.E.1 Users input is invalid  
-- Invalid input is marked as invalid
-- User must re-do invalid input
+- Invalid input is marked as invalid  
+- User must re-do invalid input  
 
 ***
 ### Use Case ID: UC5 | Use Case Name: Delete a Habit  
