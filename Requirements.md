@@ -29,6 +29,6 @@
 5. User Following and Sharing
    - can follow other users (US 05.01.01) [Searching mechanism using username?]
    - can accept follow requests (US 05.02.01)
-   - can view habits of people they are following (US 05.03.01)
+   - can view habits and their visual indicators of people they are following (US 05.03.01)
 
 
