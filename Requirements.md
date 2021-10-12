@@ -1,6 +1,6 @@
 1. User can add a Habit
    - Brief title (20 char limit), reason(30 char limit, optional?), and date to start can be added (US 01.01.01)
-   - Must select days when it should occur (Atleast one) (US 01.02.01)
+   - Must select days when it should occur (optional) (US 01.02.01)
 
 2. User can view their Habits and Edit them (US 01.04.01, US 01.03.01)
    - Have a Habits tab where the habits get listed as a list view (US 01.08.01)
