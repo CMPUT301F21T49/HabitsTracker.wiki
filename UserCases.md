@@ -32,8 +32,8 @@ The customer creates a new habit. The user is required to enter valid input for 
 ***
 
 ### Use Case ID: UC2 | Use Case Name: Plan Habit  
-#### Created By: Justin | Last Updated By: Justin  
-#### Date Created: 11/10/2021 | Date Last Updated: 11/10/2021  
+**Created By: Justin | Last Updated By: Justin**  
+**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
 
 ***
 
@@ -63,8 +63,8 @@ User selects days of the week a habit will occur.
 ***
 
 ### Use Case ID: UC3 | Use Case Name: View Habit  
-#### Created By: Justin | Last Updated By: Justin  
-#### Date Created: 11/10/2021 | Date Last Updated: 11/10/2021  
+**Created By: Justin | Last Updated By: Justin**  
+**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
 
 ***
 
@@ -88,8 +88,8 @@ User selects a Habit to view its details.
 
 ***
 ### Use Case ID: UC4 | Use Case Name: Edit Habit  
-#### Created By: Justin | Last Updated By: Justin  
-#### Date Created: 11/10/2021 | Date Last Updated: 11/10/2021  
+**Created By: Justin | Last Updated By: Justin**  
+**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
 
 ***
 
@@ -138,14 +138,25 @@ User selects to delete a habit.
 
 **Postconditions** 
 1. Habit is removed from habit list
+
 **Normal Course**  
+1.0.0. User selects a habit  
+1.0.1. User selects to delete habit  
+1.0.2. User is prompted to proceed  
+(Alternative Course 1.1)  
+1.0.3. User proceeds  
+1.0.4. Habit is removed from Habit List  
+1.0.5. User is returned to MainActivity  
+
 **Alternative Course**  
+1.1.0 User does not proceed  
+1.0.1 User is returned to Habit View  
 **Exceptions**  
 
 ***
 ### Use Case ID: UC1 | Use Case Name: Add a Habit  
-#### Created By: Justin | Last Updated By: Justin  
-#### Date Created: 11/10/2021 | Date Last Updated: 11/10/2021  
+**Created By: Justin | Last Updated By: Justin**  
+**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
 
 ***
 
