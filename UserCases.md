@@ -122,8 +122,8 @@ User edits selected habit.
 
 ***
 ### Use Case ID: UC5 | Use Case Name: Delete a Habit  
-#### Created By: Justin | Last Updated By: Justin  
-#### Date Created: 11/10/2021 | Date Last Updated: 11/10/2021  
+**Created By: Justin | Last Updated By: Justin**  
+**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
 
 ***
 
