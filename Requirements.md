@@ -31,6 +31,6 @@
    - can accept follow requests (US 05.02.01)
    - can view habits and their visual indicators of people they are following (US 05.03.01)
 
-* [All the story points to be completed for halfway checkpoint]
+`*` All the story points to be completed for halfway checkpoint
 
 
