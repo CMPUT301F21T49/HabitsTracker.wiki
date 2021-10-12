@@ -218,6 +218,38 @@ User selects to delete a habit.
 
 ***
 
+### Use Case ID: UC1 | Use Case Name: Send Follow Request
+**Created By: Justin | Last Updated By: Justin**  
+**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
+
+***
+
+**Actors**  
+**Description**  
+**Preconditions**  
+**Postconditions**  
+**Normal Course**  
+**Alternative Course**  
+**Exceptions**  
+
+***
+
+### Use Case ID: UC1 | Use Case Name: Grant/Deny Follow User
+**Created By: Justin | Last Updated By: Justin**  
+**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
+
+***
+
+**Actors**  
+**Description**  
+**Preconditions**  
+**Postconditions**  
+**Normal Course**  
+**Alternative Course**  
+**Exceptions**  
+
+***
+
 ### Use Case ID: UC1 | Use Case Name: View Other Users Habits
 **Created By: Justin | Last Updated By: Justin**  
 **Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
