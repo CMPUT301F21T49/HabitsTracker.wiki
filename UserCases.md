@@ -281,3 +281,51 @@ User selects to delete a habit.
 **Exceptions**  
 
 ***
+
+### Use Case ID: UC1 | Use Case Name: User Login
+**Created By: Justin | Last Updated By: Justin**  
+**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
+
+***
+
+**Actors**  
+**Description**  
+**Preconditions**  
+**Postconditions**  
+**Normal Course**  
+**Alternative Course**  
+**Exceptions**  
+
+***
+
+### Use Case ID: UC1 | Use Case Name: User Sign up
+**Created By: Justin | Last Updated By: Justin**  
+**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
+
+***
+
+**Actors**  
+**Description**  
+**Preconditions**  
+**Postconditions**  
+**Normal Course**  
+**Alternative Course**  
+**Exceptions**  
+
+***
+
+### Use Case ID: UC1 | Use Case Name: User Logout
+**Created By: Justin | Last Updated By: Justin**  
+**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
+
+***
+
+**Actors**  
+**Description**  
+**Preconditions**  
+**Postconditions**  
+**Normal Course**  
+**Alternative Course**  
+**Exceptions**  
+
+***
