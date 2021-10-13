@@ -168,7 +168,7 @@ User selects to delete a habit.
 User creates a habit event
 **Preconditions**  
 1. User is logged in
-2. 
+2. Habit exists
 
 **Postconditions**  
 
