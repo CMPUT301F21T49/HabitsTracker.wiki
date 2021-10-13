@@ -1,1 +1,1 @@
-![drawing](https://docs.google.com/document/d/1qaisdqVtzxTRBd1XbJIb_my8AGt9Qi0NCZ4xuG20pn8/export/png)
+![image](https://user-images.githubusercontent.com/77344010/137220867-80c2d59d-35db-47f2-b583-15dc4178a902.png)
