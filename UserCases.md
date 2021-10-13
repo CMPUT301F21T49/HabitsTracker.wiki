@@ -156,14 +156,17 @@ User selects to delete a habit.
 
 ***
 ### Use Case ID: UC1 | Use Case Name: Create Habit Event
-**Created By: Justin | Last Updated By: Justin**  
+**Created By: Justin | Last Updated By: Fan**  
 **Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
 
 ***
 
-**Actors**  
+**Actors**
+ - User  
 **Description**  
+User creates a habit event
 **Preconditions**  
+1. User is logged in
 **Postconditions**  
 **Normal Course**  
 **Alternative Course**  
