@@ -1,7 +1,7 @@
 ### **HABITSTRACKER DOCUMENTATION**
 **Product Backlog**
 - [Requirements](https://github.com/CMPUT301F21T49/HabitsTracker/wiki/Requirements)
-- [User Cases](https://github.com/CMPUT301F21T49/HabitsTracker/wiki/UserCases)
+- [Use Cases](https://github.com/CMPUT301F21T49/HabitsTracker/wiki/UseCases)
 
 **[UML](https://github.com/CMPUT301F21T49/HabitsTracker/wiki/UML)**
 
