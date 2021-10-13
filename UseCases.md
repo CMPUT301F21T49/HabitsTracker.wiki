@@ -163,11 +163,15 @@ User selects to delete a habit.
 
 **Actors**
  - User  
+
 **Description**  
 User creates a habit event
 **Preconditions**  
 1. User is logged in
+2. 
+
 **Postconditions**  
+
 **Normal Course**  
 **Alternative Course**  
 **Exceptions**  
