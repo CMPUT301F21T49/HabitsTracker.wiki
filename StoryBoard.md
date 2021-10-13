@@ -1,1 +1,1 @@
-![resources](https://docs.google.com/document/d/1qaisdqVtzxTRBd1XbJIb_my8AGt9Qi0NCZ4xuG20pn8/edit)
+![resources](https://docs.google.com/document/d/1qaisdqVtzxTRBd1XbJIb_my8AGt9Qi0NCZ4xuG20pn8/)
