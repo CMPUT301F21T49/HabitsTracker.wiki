@@ -171,8 +171,10 @@ User creates a habit event
 2. Habit exists
 
 **Postconditions**  
+Habit days of week updated/set
 
 **Normal Course**  
+1.
 **Alternative Course**  
 **Exceptions**  
 
