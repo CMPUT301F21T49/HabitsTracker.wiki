@@ -1,1 +1,1 @@
-[STORYBOARD](https://docs.google.com/document/d/1qaisdqVtzxTRBd1XbJIb_my8AGt9Qi0NCZ4xuG20pn8/edit)
+[STORYBOARD](https://snolab-my.sharepoint.com/:o:/g/personal/psingh_snolab_ca/EitnHNbAUo5OjZVXa3XFxpUB91vrzJxiGm26X3oMCGalyw?e=IOAtpH)
