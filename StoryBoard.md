@@ -1,5 +1,2 @@
-Please email purvi@ualberta.ca and I will send you a link to my OneNote notebook where the storyboard with a structured flow is.
-
-Pasting it here was of no use as the image was blur and you couldn't read anything even on zooming in. The actual picture editing was done on Google docs (by TropicalDjango) [with no actual story flow](https://docs.google.com/document/d/1qaisdqVtzxTRBd1XbJIb_my8AGt9Qi0NCZ4xuG20pn8/edit). 
-
-OneNote editing was the last option left (after trying multiple other options) and was done by purvi-535. 
+[CMPUT301 StoryBoard.pdf](https://github.com/CMPUT301F21T49/HabitsTracker/files/7326327/CMPUT301.StoryBoard.pdf)
+![StoryBoardV1](https://user-images.githubusercontent.com/60589256/137397917-de9e05d9-57d3-48fa-afce-d3242e901c84.png)
