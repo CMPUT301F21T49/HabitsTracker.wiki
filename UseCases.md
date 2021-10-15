@@ -93,6 +93,7 @@ User requests to edit a habit.
 1.0.2. User inputs data  
 (Alternative Course 1.1)  
 1.0.3. User confirms changes  
+1.0.4. Changes are reflected in the database
 **Alternative Course**  
 1.1.0. User declines changes  
 1.1.1. User is returned previous state  
@@ -139,7 +140,7 @@ User expresses desire to delete a habit.
 - User is returned to previous system state with error message  
 
 ***
-### Use Case ID: UC6 | Use Case Name: Create Habit Event
+### Use Case ID: UC5 | Use Case Name: Create Habit Event
 **Created By: Justin | Last Updated By: Fan**  
 **Date Created: 11/10/2021 | Date Last Updated: 13/10/2021**  
 
@@ -165,122 +166,239 @@ Habit days of week updated/set
 
 ***
 
-### Use Case ID: UC7 | Use Case Name: View Habit Event
+### Use Case ID: UC6 | Use Case Name: View Habit Event
 **Created By: Justin | Last Updated By: Justin**  
-**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
+**Date Created: 11/10/2021 | Date Last Updated: 14/10/2021**  
 
 ***
 
 **Actors**  
+- User
+- Database
 **Description**  
+User is able to view Habit Event details.
 **Trigger**  
+User expresses desire to view Habit Event.  
 **Preconditions**  
+1. User is logged in  
+2. Habit Event Exists  
+
 **Postconditions**  
+1. Habit Event details remain the same  
+
 **Normal Course**  
+1.0.0. System displays Habit Event details  
 **Alternative Course**  
 **Exceptions**  
+1.0.E.0. Habit Event does not exist  
+- User is returned to previous system state  
 
 ***
 
-### Use Case ID: UC8 | Use Case Name: Edit Habit Event
+### Use Case ID: UC7 | Use Case Name: Edit Habit Event
 **Created By: Justin | Last Updated By: Justin**  
-**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
+**Date Created: 11/10/2021 | Date Last Updated: 14/10/2021**  
 
 ***
 
 **Actors**  
+- User
+- Database
 **Description**  
+User is able to edit a Habit Events details.  
 **Trigger**  
+
 **Preconditions**  
+1. User is logged in
+2. Habit Event exists
+
 **Postconditions**  
+1. Changed details are persistent  
+
 **Normal Course**  
+1.0.0. System prompts user for new Event Habit details  
+(Alternative Course 1.0)  
+1.0.1. User proceeds with edit  
+1.0.2. Database is updated with new information  
 **Alternative Course**  
+1.1.0. User does not procced
+1.1.1. User is returned to previous state
 **Exceptions**  
+1.0.E.0. Database fails to update  
+- User is returned to prompt  
 
 ***
 
-### Use Case ID: UC9 | Use Case Name: Delete Habit Event
+### Use Case ID: UC8 | Use Case Name: Delete Habit Event
 **Created By: Justin | Last Updated By: Justin**  
-**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
+**Date Created: 11/10/2021 | Date Last Updated: 14/10/2021**  
 
 ***
 
 **Actors**  
-**Description**  
-**Trigger**  
-**Preconditions**  
-**Postconditions**  
-**Normal Course**  
-**Alternative Course**  
-**Exceptions**  
+- User
+- Database
 
+**Description**  
+User can delete a Habit Event.
+**Trigger**  
+User expresses desire to delete Habit Event.  
+**Preconditions**  
+1. User is logged in
+2. Habit Event Exists
+**Postconditions**  
+1. Habit Event is removed
+2. Habit is notified of Event Habit's removal
+**Normal Course**  
+1.0.0. System prompts user to delete Habit Event  
+(Alternative Course 1.0)  
+1.0.1. User proceeds  
+1.0.2. Database is updated
+**Alternative Course**
+1.1.0. User does not proceed  
+1.1.1. User is returned to previous state    
+**Exceptions**  
+1.0.E.0. Database fails  
+- User is returned to previous state with error message
+1.0.E.1. Event Habit does not exists  
+- User is returned to previous state with error message    
 ***
 
-### Use Case ID: UC10 | Use Case Name: Send Follow Request
+### Use Case ID: UC9 | Use Case Name: Send Follow Request
 **Created By: Justin | Last Updated By: Justin**  
-**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
+**Date Created: 11/10/2021 | Date Last Updated: 14/10/2021**  
 
 ***
 
 **Actors**  
+- User
+- Database
 **Description**  
+User is able to request to follow another user.
 **Trigger**  
+User expresses desire to follow another user.
 **Preconditions**  
+1. User is logged in
+2. Other user exists
+
 **Postconditions**  
+1. A Follow request is sent
+
 **Normal Course**  
+1.0.0. User is prompted for another user's unique identification  
+(Alternative Course 1.0)  
+1.0.1. User sends request  
+1.0.2. Database stores request  
 **Alternative Course**  
+1.1.0. User does not send request  
 **Exceptions**  
+1.0.E.0. Other User does not exist  
+- Prompt is shown an error message
+
+1.0.E.1. Database fails  
+- An error message is shown to user to retry  
 
 ***
 
-### Use Case ID: UC11 | Use Case Name: Grant/Deny Follow User
+### Use Case ID: UC10 | Use Case Name: Grant/Deny Follow User
 **Created By: Justin | Last Updated By: Justin**  
-**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
+**Date Created: 11/10/2021 | Date Last Updated: 14/10/2021**  
+
+***
+
+**Actors** 
+- User
+- Database
+
+**Description**
+User is able to deny/accept follow requests  
+**Trigger**  
+User selects a follow request  
+**Preconditions**  
+1. User is logged in
+2. User has follow requests
+
+**Postconditions**  
+1. Users decision broadcast to database
+
+**Normal Course**  
+1.0.0. User is prompted to accept or deny follow request  
+(Alternative Course 1.0)  
+1.0.1. User accepts follow request
+1.0.2. Follow request is removed from database  
+1.0.2. Other user's follows are updated
+**Alternative Course**  
+1.1.0 User denies follow request  
+1.1.1. Follow request is removed from database  
+**Exceptions**  
+1.0.E.0. Database fails  
+- User sent to previous state with error message to retry
+
+1.0.E.1. User ceases to exist  
+- Follow requests are removed
+
+***
+
+### Use Case ID: UC11 | Use Case Name: View Other Users Habits
+**Created By: Justin | Last Updated By: Justin**  
+**Date Created: 11/10/2021 | Date Last Updated: 14/10/2021**  
 
 ***
 
 **Actors**  
+- User
+- Followed Users
+- Database
+
 **Description**  
+User can read their followed users' habits  
 **Trigger**  
+User expressed desire to read a user's habits  
 **Preconditions**  
+1. User is logged in
+2. Followed User exists
+
 **Postconditions**  
+1. Followed User's habit remain the same
+
 **Normal Course**  
+1.0.0. User selects a followed user to view habit
+1.0.1. System shows followed user's habits
 **Alternative Course**  
 **Exceptions**  
+1.0.E.0. Database fails  
+- User is sent to previous system state
 
 ***
 
-### Use Case ID: UC12 | Use Case Name: View Other Users Habits
+### Use Case ID: UC12 | Use Case Name: Search Other Users
 **Created By: Justin | Last Updated By: Justin**  
-**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
+**Date Created: 11/10/2021 | Date Last Updated: 14/10/2021**  
 
 ***
 
 **Actors**  
+- User
+- Other Users
+- Database
 **Description**  
+User is able to search for other users by unique identification  
 **Trigger**  
+User expresses desire to search for another user.  
 **Preconditions**  
+1. User is logged in
+
 **Postconditions**  
+1. User's query is processed
+
 **Normal Course**  
+1.0.0. System prompts user to search for another user  
+1.0.1. User complete prompt
+1.0.2. Resulting query is displayed
 **Alternative Course**  
 **Exceptions**  
-
-***
-
-### Use Case ID: UC13 | Use Case Name: Search Other Users
-**Created By: Justin | Last Updated By: Justin**  
-**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
-
-***
-
-**Actors**  
-**Description**  
-**Trigger**  
-**Preconditions**  
-**Postconditions**  
-**Normal Course**  
-**Alternative Course**  
-**Exceptions**  
+1.0.E.0. Database fails  
+- User is sent to previous system state with error message
 
 ***
 
@@ -291,13 +409,35 @@ Habit days of week updated/set
 ***
 
 **Actors**  
+- User
+- Database
+
 **Description**  
+User is able to complete a habit event.  
 **Trigger**  
+User expresses desire to complete a habit event.  
 **Preconditions**  
+1. User is logged in
+2. Habit Event exists
+
 **Postconditions**  
-**Normal Course**  
+1. Habit Event is updated
+2. Corresponding Habit is updated
+
+**Normal Course**
+1.0.0. System prompts user with completion of habit event
+1.0.1. User completes prompt 
+(Alternative Course 1.0)  
+1.0.2. User proceeds  
+1.0.3. Completion is broadcast to database  
 **Alternative Course**  
+1.1.0. User does not proceed  
+1.1.1. User is sent to previous system state  
 **Exceptions**  
+1.0.E.0. Habit Event does not exist
+- User is sent to previous system state with error message
+1.0.E.1. Database fails
+- User is sent to previous system state to retry  
 
 ***
 
@@ -308,6 +448,7 @@ Habit days of week updated/set
 ***
 
 **Actors**  
+-
 **Description**  
 **Trigger**  
 **Preconditions**  
