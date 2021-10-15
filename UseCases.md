@@ -26,13 +26,14 @@ User requests to create a new habit.
 1.0.1. User completes prompts  
 (Alternative Course 1.1)  
 1.0.2. User expresses to add habit  
-1.0.3. Database adds habit
+1.0.3. Database adds habit  
 **Alternative Course**  
 1.1.0. Customer returns to  
 **Exceptions**  
 1.0.E.1. Invalid User Input (at step 1.0.1)  
 - Invalid input is marked as incorrect  
 - User must re-do input  
+
 1.0.E.2. Database fails to add Habit (at step 1.0.3.)  
 - User is sent back to system prompt with error message  
 
@@ -93,7 +94,7 @@ User requests to edit a habit.
 1.0.2. User inputs data  
 (Alternative Course 1.1)  
 1.0.3. User confirms changes  
-1.0.4. Changes are reflected in the database
+1.0.4. Changes are reflected in the database  
 **Alternative Course**  
 1.1.0. User declines changes  
 1.1.1. User is returned previous state  
@@ -116,13 +117,13 @@ User requests to edit a habit.
 **Description**  
 User can delete a habit.  
 **Trigger**  
-User expresses desire to delete a habit.
+User expresses desire to delete a habit.  
 **Preconditions**  
-1. User is logged in
-2. Habit exists
+1. User is logged in  
+2. Habit exists  
 
 **Postconditions** 
-1. Habit is removed from habit list
+1. Habit is removed from habit list  
 
 **Normal Course**  
 1.0.0. System prompts user to delete habit  
@@ -175,8 +176,9 @@ Habit days of week updated/set
 **Actors**  
 - User
 - Database
+
 **Description**  
-User is able to view Habit Event details.
+User is able to view Habit Event details.  
 **Trigger**  
 User expresses desire to view Habit Event.  
 **Preconditions**  
@@ -204,6 +206,7 @@ User expresses desire to view Habit Event.
 **Actors**  
 - User
 - Database
+
 **Description**  
 User is able to edit a Habit Events details.  
 **Trigger**  
@@ -221,8 +224,8 @@ User is able to edit a Habit Events details.
 1.0.1. User proceeds with edit  
 1.0.2. Database is updated with new information  
 **Alternative Course**  
-1.1.0. User does not procced
-1.1.1. User is returned to previous state
+1.1.0. User does not procced  
+1.1.1. User is returned to previous state  
 **Exceptions**  
 1.0.E.0. Database fails to update  
 - User is returned to prompt  
@@ -240,26 +243,29 @@ User is able to edit a Habit Events details.
 - Database
 
 **Description**  
-User can delete a Habit Event.
+User can delete a Habit Event.  
 **Trigger**  
 User expresses desire to delete Habit Event.  
 **Preconditions**  
 1. User is logged in
 2. Habit Event Exists
+
 **Postconditions**  
 1. Habit Event is removed
 2. Habit is notified of Event Habit's removal
+
 **Normal Course**  
 1.0.0. System prompts user to delete Habit Event  
 (Alternative Course 1.0)  
 1.0.1. User proceeds  
-1.0.2. Database is updated
+1.0.2. Database is updated  
 **Alternative Course**
 1.1.0. User does not proceed  
 1.1.1. User is returned to previous state    
 **Exceptions**  
 1.0.E.0. Database fails  
 - User is returned to previous state with error message
+
 1.0.E.1. Event Habit does not exists  
 - User is returned to previous state with error message    
 ***
@@ -273,10 +279,11 @@ User expresses desire to delete Habit Event.
 **Actors**  
 - User
 - Database
+
 **Description**  
-User is able to request to follow another user.
+User is able to request to follow another user.  
 **Trigger**  
-User expresses desire to follow another user.
+User expresses desire to follow another user.  
 **Preconditions**  
 1. User is logged in
 2. Other user exists
@@ -293,7 +300,7 @@ User expresses desire to follow another user.
 1.1.0. User does not send request  
 **Exceptions**  
 1.0.E.0. Other User does not exist  
-- Prompt is shown an error message
+- Prompt is shown an error message  
 
 1.0.E.1. Database fails  
 - An error message is shown to user to retry  
@@ -324,9 +331,9 @@ User selects a follow request
 **Normal Course**  
 1.0.0. User is prompted to accept or deny follow request  
 (Alternative Course 1.0)  
-1.0.1. User accepts follow request
+1.0.1. User accepts follow request  
 1.0.2. Follow request is removed from database  
-1.0.2. Other user's follows are updated
+1.0.2. Other user's follows are updated  
 **Alternative Course**  
 1.1.0 User denies follow request  
 1.1.1. Follow request is removed from database  
@@ -362,8 +369,8 @@ User expressed desire to read a user's habits
 1. Followed User's habit remain the same
 
 **Normal Course**  
-1.0.0. User selects a followed user to view habit
-1.0.1. System shows followed user's habits
+1.0.0. User selects a followed user to view habit  
+1.0.1. System shows followed user's habits  
 **Alternative Course**  
 **Exceptions**  
 1.0.E.0. Database fails  
@@ -393,8 +400,8 @@ User expresses desire to search for another user.
 
 **Normal Course**  
 1.0.0. System prompts user to search for another user  
-1.0.1. User complete prompt
-1.0.2. Resulting query is displayed
+1.0.1. User complete prompt  
+1.0.2. Resulting query is displayed  
 **Alternative Course**  
 **Exceptions**  
 1.0.E.0. Database fails  
@@ -402,7 +409,7 @@ User expresses desire to search for another user.
 
 ***
 
-### Use Case ID: UC14 | Use Case Name: Complete a Habit Event
+### Use Case ID: UC13 | Use Case Name: Complete a Habit Event
 **Created By: Justin | Last Updated By: Justin**  
 **Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
 
@@ -425,23 +432,24 @@ User expresses desire to complete a habit event.
 2. Corresponding Habit is updated
 
 **Normal Course**
-1.0.0. System prompts user with completion of habit event
-1.0.1. User completes prompt 
+1.0.0. System prompts user with completion of habit event  
+1.0.1. User completes prompt  
 (Alternative Course 1.0)  
 1.0.2. User proceeds  
 1.0.3. Completion is broadcast to database  
 **Alternative Course**  
 1.1.0. User does not proceed  
-1.1.1. User is sent to previous system state  
+1.1.1. User is sent to previous system state    
 **Exceptions**  
-1.0.E.0. Habit Event does not exist
+1.0.E.0. Habit Event does not exist  
 - User is sent to previous system state with error message
-1.0.E.1. Database fails
+
+1.0.E.1. Database fails  
 - User is sent to previous system state to retry  
 
 ***
 
-### Use Case ID: UC15 | Use Case Name: User Login
+### Use Case ID: UC14 | Use Case Name: User Login
 **Created By: Justin | Last Updated By: Justin**  
 **Date Created: 11/10/2021 | Date Last Updated: 14/10/2021**  
 
@@ -469,7 +477,7 @@ User opens application.
 1.0.2. User selects to log in  
 1.0.3. Authentication is handled with Firebase Authentication  
 1.0.4. User is logged in  
-**Alternative Course**
+**Alternative Course**  
 1.1.0. User's input is Invalid  
 1.1.1. Invalid texts are marked as invalid  
 1.1.2. User is re-prompted for authentication details  
@@ -483,7 +491,7 @@ User opens application.
 
 ***
 
-### Use Case ID: UC16 | Use Case Name: User Sign up
+### Use Case ID: UC15 | Use Case Name: User Sign up
 **Created By: Justin | Last Updated By: Justin**  
 **Date Created: 11/10/2021 | Date Last Updated: 14/10/2021**  
 
@@ -523,7 +531,7 @@ Application is opened.
 
 ***
 
-### Use Case ID: UC17| Use Case Name: User Logout
+### Use Case ID: UC16| Use Case Name: User Logout
 **Created By: Justin | Last Updated By: Justin**  
 **Date Created: 11/10/2021 | Date Last Updated: 14/10/2021**  
 
@@ -550,9 +558,9 @@ User expresses desire to log out.
 1.0.2. User is sent to login  
 **Alternative Course**  
 1.1.0 User does not proceed with login  
-1.1.1. User is sent to previous system state
+1.1.1. User is sent to previous system state  
 **Exceptions**  
 1.0.E.0. Firebase Authentication Fails  
-- User is sent to previous state with error message 
+- User is sent to previous state with error message  
 
 ***
