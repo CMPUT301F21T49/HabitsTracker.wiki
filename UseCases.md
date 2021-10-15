@@ -441,71 +441,118 @@ User expresses desire to complete a habit event.
 
 ***
 
-### Use Case ID: UC15 | Use Case Name: View Own Profile
+### Use Case ID: UC15 | Use Case Name: User Login
 **Created By: Justin | Last Updated By: Justin**  
-**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
+**Date Created: 11/10/2021 | Date Last Updated: 14/10/2021**  
 
 ***
 
 **Actors**  
--
+- User
+- Firebase Authentication
+
 **Description**  
+User is able to login.  
 **Trigger**  
+User opens application.  
 **Preconditions**  
+1. User is not logged in
+2. User exists
+
 **Postconditions**  
+1. User is logged in
+
 **Normal Course**  
-**Alternative Course**  
+1.0.0. System prompts user for authentication details  
+1.0.1. User completes authentication details  
+(Alternative Course 1.1)  
+1.0.2. User selects to log in  
+1.0.3. Authentication is handled with Firebase Authentication  
+1.0.4. User is logged in  
+**Alternative Course**
+1.1.0. User's input is Invalid  
+1.1.1. Invalid texts are marked as invalid  
+1.1.2. User is re-prompted for authentication details  
+
 **Exceptions**  
+1.0.E.0. Invalid Authentication Details
+- User is re-prompted for authentication details with error message
+
+1.0.E.1. Firebase Authentication Fails  
+- User is sent to previous state with error message 
 
 ***
 
-### Use Case ID: UC16 | Use Case Name: User Login
+### Use Case ID: UC16 | Use Case Name: User Sign up
 **Created By: Justin | Last Updated By: Justin**  
-**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
+**Date Created: 11/10/2021 | Date Last Updated: 14/10/2021**  
 
 ***
 
 **Actors**  
+- User
+- Firebase Authentication
+
 **Description**  
+User is able to sign up.  
 **Trigger**  
+Application is opened.  
 **Preconditions**  
+1. User is not logged in
+2. User does not exist
+
 **Postconditions**  
+1. User is created
+
 **Normal Course**  
+1.0.0. System prompts user for authentication details  
+1.0.1. User completes authentication details  
+(Alternative Course 1.1)  
+1.0.2. User selects to sign up  
+1.0.3. Authentication is handled with Firebase Authentication  
+1.0.4. User is logged in  
 **Alternative Course**  
+1.1.0. User's input is Invalid  
+1.1.1. Invalid texts are marked as invalid  
+1.1.2. User is re-prompted for authentication details  
 **Exceptions**  
+1.0.E.0. User Already Exists  
+- User is sent to previous system state with error message  
+1.0.E.1. Firebase Authentication fails  
+- User is sent to previous system state with error message to retry  
 
 ***
 
-### Use Case ID: UC17 | Use Case Name: User Sign up
+### Use Case ID: UC17| Use Case Name: User Logout
 **Created By: Justin | Last Updated By: Justin**  
-**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
+**Date Created: 11/10/2021 | Date Last Updated: 14/10/2021**  
 
 ***
 
 **Actors**  
+- User
+- Firebase Authentication
+
 **Description**  
+User is able to log out.  
 **Trigger**  
+User expresses desire to log out.  
 **Preconditions**  
+1. User is logged in
+
 **Postconditions**  
+1. User is logged out
+
 **Normal Course**  
+1.0.0. User is prompted to logout  
+1.0.1. User proceeds with logout  
+(Alternative Course 1.0)  
+1.0.2. User is sent to login  
 **Alternative Course**  
+1.1.0 User does not proceed with login  
+1.1.1. User is sent to previous system state
 **Exceptions**  
-
-***
-
-### Use Case ID: UC18 | Use Case Name: User Logout
-**Created By: Justin | Last Updated By: Justin**  
-**Date Created: 11/10/2021 | Date Last Updated: 11/10/2021**  
-
-***
-
-**Actors**  
-**Description**  
-**Trigger**  
-**Preconditions**  
-**Postconditions**  
-**Normal Course**  
-**Alternative Course**  
-**Exceptions**  
+1.0.E.0. Firebase Authentication Fails  
+- User is sent to previous state with error message 
 
 ***
