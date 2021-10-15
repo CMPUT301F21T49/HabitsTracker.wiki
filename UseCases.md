@@ -317,7 +317,7 @@ User expresses desire to follow another user.
 - User
 - Database
 
-**Description**
+**Description**  
 User is able to deny/accept follow requests  
 **Trigger**  
 User selects a follow request  
@@ -388,6 +388,7 @@ User expressed desire to read a user's habits
 - User
 - Other Users
 - Database
+
 **Description**  
 User is able to search for other users by unique identification  
 **Trigger**  
