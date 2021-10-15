@@ -182,8 +182,8 @@ Habit days of week updated/set
 ***
 
 ### Use Case ID: UC6 | Use Case Name: View Habit Event
-**Created By: Justin | Last Updated By: Justin**  
-**Date Created: 11/10/2021 | Date Last Updated: 14/10/2021**  
+**Created By: Justin | Last Updated By: Justin, Fan**  
+**Date Created: 11/10/2021 | Date Last Updated: 15/10/2021**  
 
 ***
 
@@ -202,9 +202,15 @@ User expresses desire to view Habit Event.
 **Postconditions**  
 1. Habit Event details remain the same  
 
-**Normal Course**  
-1.0.0. System displays Habit Event details  
+**Normal Course** 
+1.0.0. System lists Habit Events
+1.0.1. User selects desired Habit Event to view 
+1.0.2. System displays Habit Event details
+(Alternative course 1.0)
+1.0.3. User clicks 'Escape' to return to the previous system state  
 **Alternative Course**  
+1.1.0. User does not proceed
+1.1.1. User is returned to the previous System state
 **Exceptions**  
 1.0.E.0. Habit Event does not exist  
 - User is returned to previous system state  
@@ -212,8 +218,8 @@ User expresses desire to view Habit Event.
 ***
 
 ### Use Case ID: UC7 | Use Case Name: Edit Habit Event
-**Created By: Justin | Last Updated By: Justin**  
-**Date Created: 11/10/2021 | Date Last Updated: 14/10/2021**  
+**Created By: Justin | Last Updated By: Justin, Fan**  
+**Date Created: 11/10/2021 | Date Last Updated: 15/10/2021**  
 
 ***
 
@@ -224,19 +230,23 @@ User expresses desire to view Habit Event.
 **Description**  
 User is able to edit a Habit Events details.  
 **Trigger**  
-
+User clicks 'Edit' button while viewing a Habit Event
 **Preconditions**  
 1. User is logged in
 2. Habit Event exists
 
 **Postconditions**  
 1. Changed details are persistent  
+2. Database is updated
 
-**Normal Course**  
-1.0.0. System prompts user for new Event Habit details  
+**Normal Course**
+1.0.0. System lists Habit Events
+1.0.1. User selects desired Habit Event to edit  
+1.0.2. User clicks 'Edit' button
+1.0.3. System prompts user for new Event Habit details  
 (Alternative Course 1.0)  
-1.0.1. User proceeds with edit  
-1.0.2. Database is updated with new information  
+1.0.4. User proceeds with edit  
+1.0.5. Database is updated with new information  
 **Alternative Course**  
 1.1.0. User does not procced  
 1.1.1. User is returned to previous state  
@@ -247,8 +257,8 @@ User is able to edit a Habit Events details.
 ***
 
 ### Use Case ID: UC8 | Use Case Name: Delete Habit Event
-**Created By: Justin | Last Updated By: Justin**  
-**Date Created: 11/10/2021 | Date Last Updated: 14/10/2021**  
+**Created By: Justin | Last Updated By: Justin, Fan**  
+**Date Created: 11/10/2021 | Date Last Updated: 15/10/2021**  
 
 ***
 
@@ -267,9 +277,13 @@ User expresses desire to delete Habit Event.
 **Postconditions**  
 1. Habit Event is removed
 2. Habit is notified of Event Habit's removal
+3. Database is updated
 
-**Normal Course**  
-1.0.0. System prompts user to delete Habit Event  
+**Normal Course** 
+1.0.0. System lists Habit Events
+1.0.1. User selects desired Habit Event to delete  
+1.0.2. User clicks 'Delete' button
+1.0.3. System prompts user to delete Habit Event  
 (Alternative Course 1.0)  
 1.0.1. User proceeds  
 1.0.2. Database is updated  
@@ -321,9 +335,9 @@ User expresses desire to follow another user.
 
 ***
 
-### Use Case ID: UC10 | Use Case Name: Grant/Deny Follow User
-**Created By: Justin | Last Updated By: Justin**  
-**Date Created: 11/10/2021 | Date Last Updated: 14/10/2021**  
+### Use Case ID: UC10 | Use Case Name: Accept/Deny Follow Request
+**Created By: Justin | Last Updated By: Justin, Fan**  
+**Date Created: 11/10/2021 | Date Last Updated: 15/10/2021**  
 
 ***
 
