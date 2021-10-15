@@ -142,28 +142,42 @@ User expresses desire to delete a habit.
 
 ***
 ### Use Case ID: UC5 | Use Case Name: Create Habit Event
-**Created By: Justin | Last Updated By: Fan**  
-**Date Created: 11/10/2021 | Date Last Updated: 13/10/2021**  
+**Created By: Justin | Last Updated By: Justin**  
+**Date Created: 11/10/2021 | Date Last Updated: 14/10/2021**  
 
 ***
 
-**Actors**
- - User  
+**Actors**  
+- User  
+- Database 
 
 **Description**  
-User creates a habit event  
+User is able to create a habit event.  
 **Trigger**  
+User expressed desire to create a habit event.  
 **Preconditions**  
 1. User is logged in
 2. Habit exists
 
 **Postconditions**  
-Habit days of week updated/set
+Habit days of week updated/set  
 
 **Normal Course**  
-1.
+1.0.0. System prompts user for input  
+1.0.1. User inputs data  
+(Alternative Course 1.1)  
+1.0.2. User proceeds  
+1.0.3. Habit Event is added to database  
 **Alternative Course**  
+1.1.0. User does not proceed  
+1.1.1. User is sent to previous system state  
 **Exceptions**  
+1.0.E.0. Database fails  
+- User is sent to previous system state with error message to retry
+
+1.0.E.1. User Input is Invalid  
+- Invalid texts are marked as invalid
+- User is re-prompted to input data
 
 ***
 
