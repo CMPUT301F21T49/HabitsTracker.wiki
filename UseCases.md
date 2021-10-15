@@ -355,13 +355,15 @@ User selects a follow request
 
 **Postconditions**  
 1. Users decision broadcast to database
+2. User's followers status updated 
 
 **Normal Course**  
 1.0.0. User is prompted to accept or deny follow request  
 (Alternative Course 1.0)  
 1.0.1. User accepts follow request  
 1.0.2. Follow request is removed from database  
-1.0.2. Other user's follows are updated  
+1.0.3. Other user's follows are updated  
+1.0.4. Followers add to user's follower list
 **Alternative Course**  
 1.1.0 User denies follow request  
 1.1.1. Follow request is removed from database  
