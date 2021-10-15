@@ -12,6 +12,7 @@
 
 **Description**  
 The customer creates a new habit. The user is required to enter valid input for a title, reason, and a date start. Once this is done, the new habit is added to a list.  
+**Trigger**  
 **Preconditions**  
 1. User is logged in  
 
@@ -42,6 +43,7 @@ The customer creates a new habit. The user is required to enter valid input for 
 
 **Description**  
 User selects days of the week a habit will occur.  
+**Trigger**  
 **Preconditions**  
 1. User is logged in  
 2. Habit exists
@@ -73,6 +75,7 @@ User selects days of the week a habit will occur.
 
 **Description**  
 User selects a Habit to view its details.  
+**Trigger**  
 **Preconditions**  
 1. User is logged in
 2. Habit exists
@@ -98,6 +101,7 @@ User selects a Habit to view its details.
 
 **Description**  
 User edits selected habit.  
+**Trigger**  
 **Preconditions**  
 1. User is logged in  
 2. Habit exists  
@@ -132,6 +136,7 @@ User edits selected habit.
 
 **Description**  
 User selects to delete a habit.  
+**Trigger**  
 **Preconditions**  
 1. User is logged in
 2. Habit exists
@@ -165,7 +170,8 @@ User selects to delete a habit.
  - User  
 
 **Description**  
-User creates a habit event
+User creates a habit event  
+**Trigger**  
 **Preconditions**  
 1. User is logged in
 2. Habit exists
@@ -188,6 +194,7 @@ Habit days of week updated/set
 
 **Actors**  
 **Description**  
+**Trigger**  
 **Preconditions**  
 **Postconditions**  
 **Normal Course**  
@@ -204,6 +211,7 @@ Habit days of week updated/set
 
 **Actors**  
 **Description**  
+**Trigger**  
 **Preconditions**  
 **Postconditions**  
 **Normal Course**  
@@ -220,6 +228,7 @@ Habit days of week updated/set
 
 **Actors**  
 **Description**  
+**Trigger**  
 **Preconditions**  
 **Postconditions**  
 **Normal Course**  
@@ -236,6 +245,7 @@ Habit days of week updated/set
 
 **Actors**  
 **Description**  
+**Trigger**  
 **Preconditions**  
 **Postconditions**  
 **Normal Course**  
@@ -252,6 +262,7 @@ Habit days of week updated/set
 
 **Actors**  
 **Description**  
+**Trigger**  
 **Preconditions**  
 **Postconditions**  
 **Normal Course**  
@@ -268,6 +279,7 @@ Habit days of week updated/set
 
 **Actors**  
 **Description**  
+**Trigger**  
 **Preconditions**  
 **Postconditions**  
 **Normal Course**  
@@ -284,6 +296,7 @@ Habit days of week updated/set
 
 **Actors**  
 **Description**  
+**Trigger**  
 **Preconditions**  
 **Postconditions**  
 **Normal Course**  
@@ -300,6 +313,7 @@ Habit days of week updated/set
 
 **Actors**  
 **Description**  
+**Trigger**  
 **Preconditions**  
 **Postconditions**  
 **Normal Course**  
@@ -316,6 +330,7 @@ Habit days of week updated/set
 
 **Actors**  
 **Description**  
+**Trigger**  
 **Preconditions**  
 **Postconditions**  
 **Normal Course**  
@@ -332,6 +347,7 @@ Habit days of week updated/set
 
 **Actors**  
 **Description**  
+**Trigger**  
 **Preconditions**  
 **Postconditions**  
 **Normal Course**  
@@ -348,6 +364,7 @@ Habit days of week updated/set
 
 **Actors**  
 **Description**  
+**Trigger**  
 **Preconditions**  
 **Postconditions**  
 **Normal Course**  
@@ -364,6 +381,7 @@ Habit days of week updated/set
 
 **Actors**  
 **Description**  
+**Trigger**  
 **Preconditions**  
 **Postconditions**  
 **Normal Course**  
