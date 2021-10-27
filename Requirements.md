@@ -1,9 +1,11 @@
 1. User can add a Habit  
    - Brief title (20 char limit), reason(30 char limit, optional?), and date to start can be added (US 01.01.01) *
    - Must select days when it should occur (optional) (US 01.02.01) *
+   - Can choose whether it is public or private (US 01.01.01) *
 
 2. User can view their Habits and Edit them (US 01.04.01, US 01.03.01) *
    - Have a Habits tab where the habits get listed as a list view (US 01.08.01) *
+   - These habits on the list can be manually reordered. (US 01.08.02)*
 
       - which can be viewed/edited by clicking on them
 
@@ -19,7 +21,9 @@
 
       - optional comment of up to 20 characters (US 02.02.01)
       - optional photograph to record what happened (US 02.03.01)
-      - optional location to record where it happened (US 06.01.01) [Using Google maps, high risk]
+        - can take a photograph from my camera WITHIN THE APP (US 02.03.02)
+
+      - optional location to record where it happened (US 06.01.01) [Using Google maps within the map with the current phone position as the default location, high risk]
    - Completed habit events can be viewed and edited (US 02.04.01, US 02.05.01)*
    - Completed habit events can be deleted (US 02.06.01)*
 
@@ -27,9 +31,9 @@
    - can login
    - their activity saved
 5. User Following and Sharing
-   - can follow other users (US 05.01.01) [Searching mechanism using username? , high risk]
-   - can accept follow requests (US 05.02.01)
-   - can view habits and their visual indicators of people they are following (US 05.03.01)
+   - can follow other users (follow their public habits only) (US 05.01.01) [Searching mechanism using username? , high risk]
+   - can accept follow requests (follow my public habits only) (US 05.02.01)
+   - can view PUBLIC habits ONLY and their visual indicators of people they are following (US 05.03.01)
 
 `*` All the story points to be completed for halfway checkpoint
 
