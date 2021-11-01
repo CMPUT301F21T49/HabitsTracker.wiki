@@ -1,3 +1,5 @@
+### Created and Updated by Purvi Singh (purvi-535)
+
 1. User can add a Habit  
    - Brief title (20 char limit), reason(30 char limit, optional?), and date to start can be added (US 01.01.01) *
    - Must select days when it should occur (optional) (US 01.02.01) *
