@@ -6,8 +6,8 @@
    - Can choose whether it is public or private (US 01.01.01) *
 
 2. User can view their Habits and Edit them (US 01.04.01, US 01.03.01) *
-   - Have a Habits tab where the habits get listed as a list view (US 01.08.01) * **[Done: Purvi Singh]**
-   - These habits on the list can be manually reordered. (US 01.08.02)*  **[Done: Purvi Singh]**
+   - Have a Habits tab where the habits get listed as a list view (US 01.08.01) * **[Done: By Purvi Singh]**
+   - These habits on the list can be manually reordered. (US 01.08.02)*  **[Done: By Purvi Singh]**
 
       - which can be viewed/edited by clicking on them
 
