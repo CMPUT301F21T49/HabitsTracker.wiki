@@ -31,7 +31,7 @@
 
 4. Users can be uniquely identifiable in the system (US 03.01.01) *
    - can login
-   - their activity saved
+   - their activity saved [**Backend handling: Purvi Singh**]
 5. User Following and Sharing
    - can follow other users (follow their public habits only) (US 05.01.01) [Searching mechanism using username? , high risk]
    - can accept follow requests (follow my public habits only) (US 05.02.01)
