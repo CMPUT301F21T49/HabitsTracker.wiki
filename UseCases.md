@@ -482,7 +482,7 @@ User expresses desire to complete a habit event.
 
 ### Use Case ID: UC14 | Use Case Name: User Login
 **Created By: Justin | Last Updated By: Justin**  
-**Date Created: 11/10/2021 | Date Last Updated: 14/10/2021**  
+**Date Created: 11/10/2021 | Date Last Updated: 03/11/2021**  
 
 ***
 
@@ -491,12 +491,13 @@ User expresses desire to complete a habit event.
 - Firebase Authentication
 
 **Description**  
-User is able to login.  
+User is able to login using Firebase Authentication with email and password.  
 **Trigger**  
 User opens application.  
 **Preconditions**  
 1. User is not logged in
 2. User exists
+3. Firebase Services are Available
 
 **Postconditions**  
 1. User is logged in
@@ -508,10 +509,6 @@ User opens application.
 1.0.2. User selects to log in  
 1.0.3. Authentication is handled with Firebase Authentication  
 1.0.4. User is logged in  
-**Alternative Course**  
-1.1.0. User's input is Invalid  
-1.1.1. Invalid texts are marked as invalid  
-1.1.2. User is re-prompted for authentication details  
 
 **Exceptions**  
 1.0.E.0. Invalid Authentication Details
@@ -524,21 +521,23 @@ User opens application.
 
 ### Use Case ID: UC15 | Use Case Name: User Sign up
 **Created By: Justin | Last Updated By: Justin**  
-**Date Created: 11/10/2021 | Date Last Updated: 14/10/2021**  
+**Date Created: 11/10/2021 | Date Last Updated: 03/11/2021**  
 
 ***
 
 **Actors**  
 - User
 - Firebase Authentication
+- Firebase Database
 
 **Description**  
-User is able to sign up.  
+User is able to sign up using Firebase Authentication with email and password.  
 **Trigger**  
-Application is opened.  
+User decides to sign up instead of login.  
 **Preconditions**  
 1. User is not logged in
 2. User does not exist
+3. Firebase Services are Available
 
 **Postconditions**  
 1. User is created
@@ -546,19 +545,17 @@ Application is opened.
 **Normal Course**  
 1.0.0. System prompts user for authentication details  
 1.0.1. User completes authentication details  
-(Alternative Course 1.1)  
 1.0.2. User selects to sign up  
 1.0.3. Authentication is handled with Firebase Authentication  
-1.0.4. User is logged in  
-**Alternative Course**  
-1.1.0. User's input is Invalid  
-1.1.1. Invalid texts are marked as invalid  
-1.1.2. User is re-prompted for authentication details  
+1.0.4. New User is added to Firestore
+1.0.5. User is logged in  
 **Exceptions**  
 1.0.E.0. User Already Exists  
 - User is sent to previous system state with error message  
 1.0.E.1. Firebase Authentication fails  
 - User is sent to previous system state with error message to retry  
+1.0.E.2. Firebase Firestore fails  
+- User in FirebaseAuthentication is destroyed. User is asked to try again later.
 
 ***
 
