@@ -16,7 +16,7 @@
 
       - and have an add button at the bottom of the list view
 
-   - Users can delete Habit, all there Habit Events will be deleted as well (US 01.05.01, medium risk) **[Done: By Purvi Singh]**
+   - Users can delete Habit, all there Habit Events will be deleted as well (US 01.05.01, medium risk)* **[Done: By Purvi Singh]**
 
 3. Users can see their HabitEvents (uncompleted) for each day (US 02.01.01, low risk) *
    - Users can edit this habit event to tag it completed
@@ -30,7 +30,7 @@
    - Completed habit events can be deleted (US 02.06.01, low risk)*
 
 4. Users can be uniquely identifiable in the system (US 03.01.01, high risk) *
-   - can login [Done By: Justin]
+   - can login **[Done By: Justin]**
    - their activity saved [**Backend handling: Purvi Singh**]
 5. User Following and Sharing
    - can follow other users (follow their public habits only) (US 05.01.01) [Searching mechanism using username? , high risk]
