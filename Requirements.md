@@ -1,13 +1,13 @@
 ### Created and Updated by Purvi Singh (purvi-535)
 
 1. User can add a Habit  
-   - Brief title (20 char limit), reason(30 char limit, optional?), and date to start can be added (US 01.01.01) *
-   - Must select days when it should occur (optional) (US 01.02.01) *
-   - Can choose whether it is public or private (US 01.01.01) *
+   - Brief title (20 char limit), reason(30 char limit, optional?), and date to start can be added (US 01.01.01, low risk) *
+   - Must select days when it should occur (optional) (US 01.02.01, medium risk) *
+   - Can choose whether it is public or private (US 01.01.01, low risk) *
 
-2. User can view their Habits and Edit them (US 01.04.01, US 01.03.01) *
-   - Have a Habits tab where the habits get listed as a list view (US 01.08.01) * **[Done: By Purvi Singh]**
-   - These habits on the list can be manually reordered. (US 01.08.02)*  **[Done: By Purvi Singh]**
+2. User can view their Habits and Edit them (US 01.04.01, US 01.03.01. low risk) *
+   - Have a Habits tab where the habits get listed as a list view (US 01.08.01, low risk) * **[Done: By Purvi Singh]**
+   - These habits on the list can be manually reordered. (US 01.08.02, high risk)*  **[Done: By Purvi Singh]**
 
       - which can be viewed/edited by clicking on them
 
@@ -16,26 +16,26 @@
 
       - and have an add button at the bottom of the list view
 
-   - Users can delete Habit, all there Habit Events will be deleted as well (US 01.05.01) 
+   - Users can delete Habit, all there Habit Events will be deleted as well (US 01.05.01, medium risk) **[Done: By Purvi Singh]**
 
-3. Users can see their HabitEvents (uncompleted) for each day (US 02.01.01) *
+3. Users can see their HabitEvents (uncompleted) for each day (US 02.01.01, low risk) *
    - Users can edit this habit event to tag it completed
 
-      - optional comment of up to 20 characters (US 02.02.01)
-      - optional photograph to record what happened (US 02.03.01)
-        - can take a photograph from my camera WITHIN THE APP (US 02.03.02)
+      - optional comment of up to 20 characters (US 02.02.01, low risk)
+      - optional photograph to record what happened (US 02.03.01, high risk)
+        - can take a photograph from my camera WITHIN THE APP (US 02.03.02, high risk)
 
       - optional location to record where it happened (US 06.01.01) [Using Google maps within the map with the current phone position as the default location, high risk]
-   - Completed habit events can be viewed and edited (US 02.04.01, US 02.05.01)*
-   - Completed habit events can be deleted (US 02.06.01)*
+   - Completed habit events can be viewed and edited (US 02.04.01, US 02.05.01, medium risk)*
+   - Completed habit events can be deleted (US 02.06.01, low risk)*
 
-4. Users can be uniquely identifiable in the system (US 03.01.01) *
-   - can login
+4. Users can be uniquely identifiable in the system (US 03.01.01, high risk) *
+   - can login [Done By: Justin]
    - their activity saved [**Backend handling: Purvi Singh**]
 5. User Following and Sharing
    - can follow other users (follow their public habits only) (US 05.01.01) [Searching mechanism using username? , high risk]
-   - can accept follow requests (follow my public habits only) (US 05.02.01)
-   - can view PUBLIC habits ONLY and their visual indicators of people they are following (US 05.03.01)
+   - can accept follow requests (follow my public habits only) (US 05.02.01, low risk)
+   - can view PUBLIC habits ONLY and their visual indicators of people they are following (US 05.03.01, medium risk)
 
 `*` All the story points to be completed for halfway checkpoint
 
