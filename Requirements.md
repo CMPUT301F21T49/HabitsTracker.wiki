@@ -18,7 +18,7 @@
 
    - Users can delete Habit, all there Habit Events will be deleted as well (US 01.05.01, medium risk)* **[Done: By Purvi Singh]**
 
-3. Users can see their HabitEvents (uncompleted) for each day (US 02.01.01, low risk) *
+3. Users can see their HabitEvents (uncompleted) for each day (US 02.01.01, low risk) *  [GUI done]
    - Users can edit this habit event to tag it completed
 
       - optional comment of up to 20 characters (US 02.02.01, low risk)
@@ -32,7 +32,7 @@
 4. Users can be uniquely identifiable in the system (US 03.01.01, high risk) *
    - can login **[Done By: Justin]**
    - their activity saved [**Backend handling: Purvi Singh**]
-5. User Following and Sharing
+5. User Following and Sharing  **[GUI done]**
    - can follow other users (follow their public habits only) (US 05.01.01) [Searching mechanism using username? , high risk]
    - can accept follow requests (follow my public habits only) (US 05.02.01, low risk)
    - can view PUBLIC habits ONLY and their visual indicators of people they are following (US 05.03.01, medium risk)
