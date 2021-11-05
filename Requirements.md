@@ -18,7 +18,7 @@
 
    - Users can delete Habit, all there Habit Events will be deleted as well (US 01.05.01, medium risk)* **[Done: By Purvi Singh]**
 
-3. Users can see their HabitEvents (uncompleted) for each day (US 02.01.01, low risk) *  [GUI done]
+3. Users can see their HabitEvents (uncompleted) for each day (US 02.01.01, low risk) *  **[GUI done]**
    - Users can edit this habit event to tag it completed
 
       - optional comment of up to 20 characters (US 02.02.01, low risk)
