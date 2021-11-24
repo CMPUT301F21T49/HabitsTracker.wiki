@@ -9,7 +9,7 @@
    - Have a Habits tab where the habits get listed as a list view (US 01.08.01, low risk) * **[Done: By Purvi Singh]**
    - These habits on the list can be manually reordered. (US 01.08.02, high risk)*  **[Done: By Purvi Singh]**
 
-      - which can be viewed/edited by clicking on them
+      - which can be viewed/edited by clicking on them **[Done: Purvi Singh]**
 
            - What details to show?
            - Need a visual stat showing how closely the user is following their plan over time (US 01.09.01)  [How many HabitEvents were completed]
