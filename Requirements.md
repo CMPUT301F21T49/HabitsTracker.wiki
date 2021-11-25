@@ -26,7 +26,7 @@
         - ~~can take a photograph from my camera WITHIN THE APP (US 02.03.02, high risk)~~
 
       - ~~optional location to record where it happened (US 06.01.01) [Using Google maps within the map with the current phone position as the default location, high risk]~~
-   - Completed habit events can be viewed and edited (US 02.04.01, US 02.05.01, medium risk)*
+   - Completed habit events can be viewed and edited (US 02.04.01 **[Done: By Purvi Singh]**, US 02.05.01, medium risk)*
    - Completed habit events can be deleted (US 02.06.01, low risk)* **[Done: By Purvi Singh]**
 
 4. Users can be uniquely identifiable in the system (US 03.01.01, high risk) * **[Done]**
