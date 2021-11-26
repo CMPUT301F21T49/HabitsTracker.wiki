@@ -35,7 +35,7 @@
 5. User Following and Sharing  **[GUI done]**
    - can follow other users (follow their public habits only) (US 05.01.01) [Searching mechanism using username? , high risk] **[Done: By Justin]**
    - can accept follow requests (follow my public habits only) (US 05.02.01, low risk) **[Done: By Justin]**
-   - can view PUBLIC habits ONLY and their visual indicators of people they are following (US 05.03.01, medium risk)
+   - can view PUBLIC habits ONLY and their visual indicators of people they are following (US 05.03.01, medium risk) **[Done: By Justin]**
 
 `*` All the story points to be completed for halfway checkpoint
 
