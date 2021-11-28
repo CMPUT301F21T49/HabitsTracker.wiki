@@ -18,15 +18,15 @@
 
    - Users can delete Habit, all there Habit Events will be deleted as well (US 01.05.01, medium risk)* **[Done: By Purvi Singh]**
 
-3. Users can see their HabitEvents (uncompleted) for each day (US 02.01.01, low risk) *  **[GUI done: Purvi Singh]**
-   - Users can edit this habit event to tag it completed
+3. Users can see their HabitEvents (uncompleted) for each day (US 02.01.01, low risk) *  **[GUI done: Purvi Singh]** [Done: By Saif]**
+   - Users can edit this habit event to tag it completed [Done: By Saif]**
 
-      - optional comment of up to 20 characters (US 02.02.01, low risk)
+      - optional comment of up to 20 characters (US 02.02.01, low risk) [Done: By Saif]**
       - ~~optional photograph to record what happened (US 02.03.01, high risk)~~
         - ~~can take a photograph from my camera WITHIN THE APP (US 02.03.02, high risk)~~
 
       - ~~optional location to record where it happened (US 06.01.01) [Using Google maps within the map with the current phone position as the default location, high risk]~~
-   - Completed habit events can be viewed and edited (US 02.04.01 **[Done: By Purvi Singh]**, US 02.05.01, medium risk)*
+   - Completed habit events can be viewed and edited (US 02.04.01 **[Done: By Purvi Singh]**, US 02.05.01, medium risk)* [Done edit functionality: By Saif]**
    - Completed habit events can be deleted (US 02.06.01, low risk)* **[Done: By Purvi Singh]**
 
 4. Users can be uniquely identifiable in the system (US 03.01.01, high risk) * **[Done]**
