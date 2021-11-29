@@ -1,4 +1,3 @@
-To be developed as the project progresses..
 
 **By: Purvi Singh**
 
