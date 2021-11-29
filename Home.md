@@ -37,5 +37,7 @@
 - Habit Events page: Addition/Deletion/Editing: Done 
 - Add more testing
 - Add javadoc comments
+- UML update
+- CRC Cards Update
 - Refactoring
 - Addressing Feedback
