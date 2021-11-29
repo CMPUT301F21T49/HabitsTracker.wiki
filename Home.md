@@ -13,7 +13,7 @@
 
   _Meetings: Lab session on Wednesday (Demo with TA mentor, review), Discord used regularly_ 
 
-  **Which story points completed by which member along with their risk level/priority is on Requirements page**
+  **Which story points completed by which member along with their risk level/priority is on [Requirements page](https://github.com/CMPUT301F21T49/HabitsTracker/wiki/Requirements)**
 
 **Week of 8th Nov**
 - Habit Addition/Deletion
